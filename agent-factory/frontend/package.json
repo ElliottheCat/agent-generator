@@ -1,0 +1,20 @@
+{
+  "name": "agent-factory-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "vue": "^3.3.0",
+    "vue-router": "^4.2.0",
+    "axios": "^1.6.0",
+    "pinia": "^2.1.0"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "~5.0.0",
+    "typescript": "~5.0.0"
+  }
+}
